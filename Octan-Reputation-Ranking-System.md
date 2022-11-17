@@ -26,10 +26,13 @@ https://drive.google.com/file/d/12F5FPP6ep_Scif35_Ankfvks67tF51D5/view?usp=shari
 ![reputation score flow within Octan's Products](https://user-images.githubusercontent.com/45308207/202169476-6f0259cb-ddcd-479e-80a0-f68f35ba7baa.png)
 > Current reputation score flow within Octan's Products
 
-#Experiments
+# Experiments
 In the following, we provide several reputation ranking computed from data samples on BSC, BTTC, Aurora and Polygon. The folder includes lists of entire ranking scores and Top100 with identity (if any), additional statistics (total transactions, total in-transactions), according to specified chains. Refer to https://drive.google.com/drive/folders/1LmCoMSmgsz2Xz-IfELvijTrhNcZcqcDD?usp=share_link
 - Reputation Rank on BSC (3.3M transactions)
 - Reputation Rank on BTTC (~1.4M transactions, 90k blocks) and Aurora (~60k transactions, 270k blocks)
-- Reputation Rank on Polygon (~7M transactions, 100k blocks)
+- Reputation Rank on Polygon (~7M transactions, 100k blocks) 
+
+# Weighting transactions
+Newer transactions should be weighted higher than old ones. The weighting function should be increasing and bounded as block height increases. [Logistic functions](https://en.wikipedia.org/wiki/Logistic_function) are good candidates. 
 
 
