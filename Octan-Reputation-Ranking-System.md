@@ -27,9 +27,9 @@ https://drive.google.com/file/d/12F5FPP6ep_Scif35_Ankfvks67tF51D5/view?usp=shari
 > Current reputation score flow within Octan's Products
 
 #Experiments
-In the following, we provide several reputation ranking computed from data samples on BSC, BTTC, Aurora and Polygon. The folder includes an entire list of ranking scores and Top100 with identity (if any), additional statistics (total transactions, total in-transactions). 
-- Reputation Rank on BSC (3.3M transactions): https://drive.google.com/drive/folders/14SvQS9Hhlju0Fghtbb6tw_ofr655zeeP?fbclid=IwAR3KMsKvXVSOz2d2G-BE0IE54WBjCy1SKCKhlj6ilS8wWOEtUB3SHLf6LMU
-- Reputation Rank on BTTC (~1.4M transactions, 90k blocks) and Aurora (~60k transactions, 270k blocks):  [https://drive.google.com/drive/folders/1LmCoMSmgsz2Xz-IfELvijTrhNcZcqcDD?usp=share_link](https://drive.google.com/drive/folders/1LmCoMSmgsz2Xz-IfELvijTrhNcZcqcDD?usp=share_link&fbclid=IwAR1J31pj4c3EsPvdClRiJuNfmum9LbQ-jJYohBgsl-x613N6I3pqqHM53TA)
-- Reputation Rank on Polygon (~7M transactions, 100k blocks): [https://drive.google.com/drive/folders/1LmCoMSmgsz2Xz-IfELvijTrhNcZcqcDD?usp=share_link](https://drive.google.com/drive/folders/1LmCoMSmgsz2Xz-IfELvijTrhNcZcqcDD?usp=share_link&fbclid=IwAR1tFfa-fdKuBpiBCqYSJa4al6S89fV-xQ2WYvAmsmx9UfFU15xHp2Y6xMM)
+In the following, we provide several reputation ranking computed from data samples on BSC, BTTC, Aurora and Polygon. The folder includes lists of entire ranking scores and Top100 with identity (if any), additional statistics (total transactions, total in-transactions), according to specified chains. Refer to https://drive.google.com/drive/folders/1LmCoMSmgsz2Xz-IfELvijTrhNcZcqcDD?usp=share_link
+- Reputation Rank on BSC (3.3M transactions)
+- Reputation Rank on BTTC (~1.4M transactions, 90k blocks) and Aurora (~60k transactions, 270k blocks)
+- Reputation Rank on Polygon (~7M transactions, 100k blocks)
 
 
